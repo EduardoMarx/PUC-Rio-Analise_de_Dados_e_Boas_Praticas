@@ -48,6 +48,7 @@ As versões das bibliotecas utilizadas estão registradas na seção 3 do notebo
 | Análise_de_Dados_e_Boas_Práticas_(40530010055_20260_02)_v1.0.ipynb | Notebook contendo a análise exploratória, o pré-processamento, as decisões e as conclusões do trabalho. |
 | olist_orders_dataset.csv | Dataset utilizado no trabalho. |
 | README.md | Documentação do repositório. |
+| requirements.txt | Relação das bibliotecas utilizadas e suas respectivas versões. |
 
 ## Execução do notebook
 
